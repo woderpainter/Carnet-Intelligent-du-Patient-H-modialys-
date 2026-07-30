@@ -1,0 +1,6 @@
+{
+  "name": "Carnet Intelligent du Patient Hémodialysé",
+  "description": "Application premium de suivi médical pour patients en hémodialyse chronique: séances, poids sec, fistule, biologie, hydratation, alimentation, rappels et assistant IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
